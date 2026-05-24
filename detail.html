@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ApexFit - 课程详情</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container detail-page">
+        <header class="detail-header">
+            <button class="back-btn" onclick="goBack()">
+                <i class="fas fa-arrow-left"></i>
+            </button>
+            <div class="search-bar">
+                <input type="text" placeholder="课程详情">
+                <i class="fas fa-search"></i>
+            </div>
+            <button class="share-btn">
+                <i class="fas fa-share-alt"></i>
+            </button>
+            <button class="favorite-btn" id="favoriteBtn" onclick="toggleDetailFavorite()">
+                <i class="far fa-heart" id="favoriteIcon"></i>
+            </button>
+        </header>
+
+        <section class="detail-hero">
+            <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=800" alt="课程封面" class="hero-image">
+            <span class="hero-badge">热门推荐</span>
+            <h1 class="hero-title">撕裂胸肌：进阶增肌计划</h1>
+        </section>
+
+        <section class="detail-price">
+            <div class="price-section">
+                <span class="current-price">¥199</span>
+                <span class="original-price">¥399</span>
+                <span class="discount-badge">限时特惠</span>
+            </div>
+            <div class="participants">
+                <div class="avatars">
+                    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=30" alt="用户头像" class="avatar">
+                    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=30" alt="用户头像" class="avatar">
+                    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=30" alt="用户头像" class="avatar">
+                    <span class="more-users">2k+</span>
+                </div>
+                <span class="participant-count">1,240人已参与训练</span>
+            </div>
+        </section>
+
+        <section class="detail-stats">
+            <div class="stat-item">
+                <div class="stat-icon-wrapper blue">
+                    <i class="fas fa-star"></i>
+                </div>
+                <span class="stat-label">难度</span>
+                <span class="stat-value">进阶</span>
+            </div>
+            <div class="stat-item">
+                <div class="stat-icon-wrapper cyan">
+                    <i class="fas fa-clock"></i>
+                </div>
+                <span class="stat-label">时长</span>
+                <span class="stat-value">45分钟</span>
+            </div>
+            <div class="stat-item">
+                <div class="stat-icon-wrapper green">
+                    <i class="fas fa-target"></i>
+                </div>
+                <span class="stat-label">部位</span>
+                <span class="stat-value">胸部/三头</span>
+            </div>
+        </section>
+
+        <section class="detail-intro">
+            <h2 class="section-title">课程介绍</h2>
+            <p class="intro-text">
+                本课程由专业健身教练团队设计，专注于胸部肌肉的围度增长与形态塑造。结合了大重量复合动作与孤立刺激，通过科学的容量管理，助你突破增肌瓶颈期。
+            </p>
+        </section>
+
+        <section class="detail-exercises">
+            <div class="section-header">
+                <h2 class="section-title">包含动作</h2>
+                <span class="exercise-count">共 8 个动作</span>
+            </div>
+            <div class="exercises-list">
+                <div class="exercise-item">
+                    <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=120" alt="哑铃平地卧推" class="exercise-image">
+                    <div class="exercise-info">
+                        <div class="exercise-number">01</div>
+                        <div class="exercise-content">
+                            <h4 class="exercise-name">哑铃平地卧推</h4>
+                            <span class="exercise-sets">12次 × 4组</span>
+                        </div>
+                    </div>
+                    <i class="fas fa-chevron-right arrow-icon"></i>
+                </div>
+
+                <div class="exercise-item">
+                    <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=120" alt="上斜哑铃飞鸟" class="exercise-image">
+                    <div class="exercise-info">
+                        <div class="exercise-number">02</div>
+                        <div class="exercise-content">
+                            <h4 class="exercise-name">上斜哑铃飞鸟</h4>
+                            <span class="exercise-sets">15次 × 3组</span>
+                        </div>
+                    </div>
+                    <i class="fas fa-chevron-right arrow-icon"></i>
+                </div>
+
+                <div class="exercise-item">
+                    <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=120" alt="杠铃窄距卧推" class="exercise-image">
+                    <div class="exercise-info">
+                        <div class="exercise-number">03</div>
+                        <div class="exercise-content">
+                            <h4 class="exercise-name">杠铃窄距卧推</h4>
+                            <span class="exercise-sets">10次 × 4组</span>
+                        </div>
+                    </div>
+                    <i class="fas fa-chevron-right arrow-icon"></i>
+                </div>
+
+                <div class="exercise-item">
+                    <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=120" alt="绳索夹胸" class="exercise-image">
+                    <div class="exercise-info">
+                        <div class="exercise-number">04</div>
+                        <div class="exercise-content">
+                            <h4 class="exercise-name">绳索夹胸</h4>
+                            <span class="exercise-sets">20次 × 3组</span>
+                        </div>
+                    </div>
+                    <i class="fas fa-chevron-right arrow-icon"></i>
+                </div>
+            </div>
+        </section>
+
+        <section class="detail-prepare">
+            <div class="prepare-card">
+                <div class="prepare-icon">
+                    <i class="fas fa-info-circle"></i>
+                </div>
+                <div class="prepare-content">
+                    <h3 class="prepare-title">训练准备</h3>
+                    <p class="prepare-text">
+                        建议准备可调式哑铃、卧推凳及充足的饮用水。开始前请确保进行5-10分钟热身。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <div class="action-bar">
+            <button class="preview-btn">
+                <i class="fas fa-play"></i>
+            </button>
+            <button class="start-btn">开始训练</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

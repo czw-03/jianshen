@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ApexFit - 健身应用</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <header class="header">
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-flame"></i>
+                </div>
+                <span class="logo-text">ApexFit</span>
+            </div>
+            <button class="header-menu">
+                <i class="fas fa-ellipsis-v"></i>
+            </button>
+        </header>
+
+        <section class="banner">
+            <div class="banner-content">
+                <span class="banner-badge">火热报名</span>
+                <h1 class="banner-title">7天极速燃脂挑战</h1>
+                <p class="banner-desc">专业教练带练，周消耗3500大卡</p>
+            </div>
+        </section>
+
+        <nav class="nav-grid">
+            <a href="#training" class="nav-item">
+                <div class="nav-icon training-icon">
+                    <i class="fas fa-dumbbell"></i>
+                </div>
+                <span class="nav-label">训练</span>
+            </a>
+            <a href="courses.html" class="nav-item">
+                <div class="nav-icon course-icon">
+                    <i class="fas fa-play-circle"></i>
+                </div>
+                <span class="nav-label">课程</span>
+            </a>
+            <a href="#equipment" class="nav-item">
+                <div class="nav-icon equipment-icon">
+                    <i class="fas fa-circle"></i>
+                </div>
+                <span class="nav-label">器械</span>
+            </a>
+            <a href="#nutrition" class="nav-item">
+                <div class="nav-icon nutrition-icon">
+                    <i class="fas fa-apple-alt"></i>
+                </div>
+                <span class="nav-label">饮食</span>
+            </a>
+        </nav>
+
+        <section class="stats-section">
+            <div class="section-header-row">
+                <h2 class="section-title">今日运动数据</h2>
+                <a href="stats.html" class="view-report">详情报告 ></a>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon time-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <div class="stat-value">42</div>
+                    <div class="stat-label">分钟时长</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon calorie-icon">
+                        <i class="fas fa-fire"></i>
+                    </div>
+                    <div class="stat-value">580</div>
+                    <div class="stat-label">消耗(大卡)</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon progress-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <div class="stat-value">8.2</div>
+                    <div class="stat-label">完成率(%)</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="courses-section">
+            <div class="section-header-row">
+                <div>
+                    <h2 class="section-title">为你推荐</h2>
+                    <span class="section-subtitle">基于你的运动偏好智能匹配</span>
+                </div>
+                <a href="courses.html" class="view-all">全部课程</a>
+            </div>
+            
+            <div class="courses-list">
+                <div class="course-card" onclick="goToDetail('hiit')">
+                    <div class="course-badge advanced">高级</div>
+                    <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=400" alt="全身燃脂HIIT进阶" class="course-cover">
+                    <h3 class="course-title">全身燃脂 HIIT 进阶</h3>
+                    <div class="course-info">
+                        <span class="course-duration">
+                            <i class="fas fa-clock"></i> 25 min
+                        </span>
+                        <span class="course-calories">
+                            <i class="fas fa-fire"></i> 320 kcal
+                        </span>
+                    </div>
+                    <button class="course-favorite" onclick="toggleFavorite(event, 'hiit')">
+                        <i class="far fa-heart"></i>
+                    </button>
+                </div>
+
+                <div class="course-card" onclick="goToDetail('core')">
+                    <div class="course-badge intermediate">中级</div>
+                    <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=400" alt="晨间核心力量唤醒" class="course-cover">
+                    <h3 class="course-title">晨间核心力量唤醒</h3>
+                    <div class="course-info">
+                        <span class="course-duration">
+                            <i class="fas fa-clock"></i> 15 min
+                        </span>
+                        <span class="course-calories">
+                            <i class="fas fa-fire"></i> 180 kcal
+                        </span>
+                    </div>
+                    <button class="course-favorite" onclick="toggleFavorite(event, 'core')">
+                        <i class="far fa-heart"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section class="goal-section">
+            <div class="goal-card">
+                <div class="goal-icon">
+                    <i class="fas fa-bolt"></i>
+                </div>
+                <div class="goal-content">
+                    <h3 class="goal-title">设定本周运动目标</h3>
+                    <p class="goal-desc">科学增肌，离理想身材更近一步</p>
+                </div>
+                <button class="goal-btn">去设置</button>
+            </div>
+        </section>
+
+        <nav class="bottom-nav">
+            <a href="index.html" class="nav-active">
+                <i class="fas fa-home"></i>
+                <span>首页</span>
+            </a>
+            <a href="courses.html">
+                <i class="fas fa-search"></i>
+                <span>探索</span>
+            </a>
+            <a href="stats.html">
+                <i class="fas fa-chart-bar"></i>
+                <span>统计</span>
+            </a>
+            <a href="profile.html">
+                <i class="fas fa-user"></i>
+                <span>我的</span>
+            </a>
+        </nav>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
